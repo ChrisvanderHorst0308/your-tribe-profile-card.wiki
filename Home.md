@@ -1,20 +1,14 @@
 
-![Schermafbeelding 2022-09-06 132109](https://user-images.githubusercontent.com/112861116/188625662-89776ebe-505e-4778-919a-87014d79abee.png)
-links boven staat de selector "button" die refereert naar een specefiek element in html, in de geval button. 
-
-background: linear-gradient() is een propertie van de button was in dit geval de eigenschap van de achtergrond bepaald. In dit geval zit er een gradient in tussen 2 kleuren'
-
+![image](https://user-images.githubusercontent.com/112861116/199700633-95055f3a-953d-4cd2-9eec-53c851e6c56f.png)
+Links boven staat een selector (.kaart) die refereert naar een specefiek html element namelijk een div.
+`border-radius: 10px` is een propertie die in dit geval een eigenschap aan de kaart geeft, namelijk dat het afgeronde hoeken krijgt.
 
 
----------------------------------------------------------------------------------------------------------
+***
 
-![Schermafbeelding 2022-09-06 142302](https://user-images.githubusercontent.com/112861116/188634077-79536a10-70a1-457f-a82c-4d6a919dc524.png)
-
-
-links boven staat de selector "h1" die refereert naar een specefiek element in html, namelijk de header 1.
-
-verder staat er color: rgb(255,255,255) dit is een property van h1 dat in dit geval de kleur van de letter bep
-aalt.
+![image](https://user-images.githubusercontent.com/112861116/199701366-14e9df9f-35c1-4d0d-a8d2-5b7ac50f32ae.png)
+links boven zie je `.contactgegevens > p` dit is een selector die refereert naar een paragraph in een div element in html.
+Daaronder staat `font-size: 20px` dit is een property die een eigenschap geeft, namelijk de grote van de letters.``
 
 ***
 
