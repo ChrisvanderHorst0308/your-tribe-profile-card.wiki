@@ -1,13 +1,12 @@
-![image](https://user-images.githubusercontent.com/112861116/188857831-ca30f5e6-cc7b-4eab-afb9-ee8ed8c5ea9e.png)
-Dis is het nieuwe definitieve design van de voorkant van het visite kaartje. Ik heb verschillende elementen van visuele  hiërarchie gebruikt. Zo vind ik het bijvoorbeeld belangrijk dat de gebruiker als eerst mijn naam leest. Dit heb ik bereikt door mijn naam in grote letters in het midden van het scherm te plaatsen. Ook staat het in contrast met rood en komt veel meer naar voren. Verder vond ik het belangrijk om de gebruiker te laten zien wie ik nou ben. Daarom heb ik mijn foto een groot formaat gegeven. Verder heb ik mijn achternaam een kleiner formaat gegeven. en "student FDD" een nog kleiner formaat. Hierdoor leest de gebruik de content van groot naar klein. 
 
-Verder heb ik aan de onderkant 2 knoppen staan met een donkere kleur rood in contrast met zwart. Dit valt minder op. Deze knoppen zal de gebruiker brengen naar extra informatie over mij. 
+![20221103_105141](https://user-images.githubusercontent.com/112861116/199696593-4a13d562-898b-4284-b536-4a630bc5b623.jpg)
 
-Als allerlaatst heb ik mijn persoons gegevens een nog ander contrast gegeven namelijk rood op wit. Omdat ik wil dat de gebruiker dit als laatst leest heb ik dit helemaal rechts van het scherm gepositioneerd.
+Dit is het nieuwe definitieve design voor mijn visite kaartje. Ik heb verschillende elementen van visuele hiërarchie gebruikt. Zo vind ik het belangrijk dat de gebruiker als eers mij zie ziet. Dit heb bereikt door mijn profiel foto het grootst boven aan te plaatsen. Daaronder heb ik in grote letters mijn naam gezet. Hierdoor krijgt de gebruiker naast een beeld van mij ook mijn naam. Vervolgens heb ik daar onder "student FDND" & "Hogeschool van Amsterdam" gezet. Dit twee items heb ik in een wat dunner lettertype gezet met een veel lichtere kleur zwart. Daaronder heb ik persoonsgegevens staan. Dit heb ik een h4 gezet. vervolgens heb ik mijn nummer, email adres en stad in een kleiner lettertype er onder gepositioneerd. Ook heb ik het tegenovergestelde contrast gebruikt namelijk wit op zwart.
 
-
+ 
 Ontwerpkeuze
-De mooiste stad van het land Utrecht heeft de kleuren rood en wit. Ik kom hier vandaan en heb daarom deze kleuren gekozen. Verder heb ik zoveel mogelijk gebruikt gemaakt van strakke lijnen.
+Ik heb voor een simpel design gekozen. Voor de visuele hiërarchie moest ik een hoog contrast gebruiken, daarom heb ik voor zwart en wit gekozen.
+
 
 -----------------------------------------------------------------------------------------------------------------------
 
