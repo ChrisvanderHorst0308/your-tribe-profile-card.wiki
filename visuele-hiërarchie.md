@@ -1,5 +1,6 @@
 
-![20221103_105141](https://user-images.githubusercontent.com/112861116/199696593-4a13d562-898b-4284-b536-4a630bc5b623.jpg)
+![20221103_105137 (1)](https://user-images.githubusercontent.com/112861116/199699689-8520a7a2-8368-4fa4-b614-8ac97b5dc2c7.jpg)
+
 
 Dit is het nieuwe definitieve design voor mijn visite kaartje. Ik heb verschillende elementen van visuele hiërarchie gebruikt. Zo vind ik het belangrijk dat de gebruiker als eers mij zie ziet. Dit heb bereikt door mijn profiel foto het grootst boven aan te plaatsen. Daaronder heb ik in grote letters mijn naam gezet. Hierdoor krijgt de gebruiker naast een beeld van mij ook mijn naam. Vervolgens heb ik daar onder "student FDND" & "Hogeschool van Amsterdam" gezet. Dit twee items heb ik in een wat dunner lettertype gezet met een veel lichtere kleur zwart. Daaronder heb ik persoonsgegevens staan. Dit heb ik een h4 gezet. vervolgens heb ik mijn nummer, email adres en stad in een kleiner lettertype er onder gepositioneerd. Ook heb ik het tegenovergestelde contrast gebruikt namelijk wit op zwart.
 
